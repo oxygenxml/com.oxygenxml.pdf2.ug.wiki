@@ -13,10 +13,14 @@ To implement these requirements we need to override some XSLT templates that are
 You can find below the XSLT templates that should be overridden in order to accomplish this task: 
 * **<xsl:template match="*" mode="insertChapterFirstpageStaticContent">**
 The default implementation of this template generated the static text Chapter and the chapter's number on separate rows.
-This template will be changed to generate only the chapter's number.<xsl:template name="processTopicChapter">
+This template will be changed to generate only the chapter's number.
+
+* **<xsl:template name="processTopicChapter">**
 This is the template that process the entire chapter. We'll change the first part of the template, associated with chapter's title and number to generate a table with a row and two cell. The former cell will render the chapter's title and the second will be used for its number.
-In the same way, we'll override other XSLT templates like processTopicNotices, processTopicAppendix or processFrontMatterTopic because they are used for top level topics like notices, appendix allowed in a DITA bookmap. These topics have a similar rendering like chapter.
-<xsl:template match="*" mode="createMiniToc">
-This template is used to generate the MINITOC area. In the left part are presented links to chapter's topics and in the right part is presented the chapter's content. 
+
+In the same way, we'll override other XSLT templates like **processTopicNotices**, **processTopicAppendix** or **processFrontMatterTopic** because they are used for top level topics like **notices**, **appendix** allowed in a DITA bookmap. These topics have a similar rendering like chapter.
+
+* **<xsl:template match="*" mode="createMiniToc">**
+This template is used to generate the **MINITOC** area. In the left part are presented links to chapter's topics and in the right part is presented the chapter's content. 
 We'll change this template to generate the both areas one after another like in the next picture:
 You can see all these changes on the GITHUB project associated with this customization: .
