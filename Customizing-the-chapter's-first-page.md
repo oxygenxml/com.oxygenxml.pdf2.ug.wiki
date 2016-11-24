@@ -17,7 +17,7 @@ This template will be changed to generate only the chapter's number.
 
 * **<xsl:template name="processTopicChapter">**
 This is the template that process the entire chapter. We'll change the first part of the template, associated with chapter's title and number to generate a table with a row and two cell. The former cell will render the chapter's title and the second will be used for its number.
-[[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/ug-chapter_number_transform.PNG]]
+    [[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/chapter_number_transform.png]]
     In the same way, we'll override other XSLT templates like **processTopicNotices**, **processTopicAppendix** or **processFrontMatterTopic** because they are used for top level topics like **notices**, **appendix** allowed in a DITA bookmap. These topics have a similar rendering like chapter.
 
 * **<xsl:template match="*" mode="createMiniToc">**
