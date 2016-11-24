@@ -8,9 +8,10 @@ The first two lines presents a static label **Chapter** followed by the chapter'
 We want to simplify the first part of the page to presents the chapter's title and its number on a single row followed by a thin line. Also, we want to change the presentation for **MINITOC** and chapter's summary, we want to present them in separate blocks, one after another like in the following picture:
 [[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/ug-chapter_first_page.PNG|alt=octocat]]
 
-To implement these requirements we need to override some XSLT templates that are responsible for the layout of the chapter's first page. All of these templates are defined in the DITA-OT-2.4/plugins/org.dita.pdf2/xsl/fo/commons.xsl file. Thus, I will create a similar XSLT stylesheet in the plugin's customization folder with path: com.oxygenxml.pdf2.ug/Customization/fo/xsl/commons.xsl. This is a convention that helps you to identify the original file from where the templates were copied if you want to change them or you find issues in the future.
+To implement these requirements we need to override some XSLT templates that are responsible for the layout of the chapter's first page. All of these templates are defined in the `DITA-OT-2.4/plugins/org.dita.pdf2/xsl/fo/commons.xsl` file. Thus, I will create a similar XSLT stylesheet in the plugin's customization folder with path: `com.oxygenxml.pdf2.ug/Customization/fo/xsl/commons.xsl`. This is a convention that helps you to identify the original file from where the templates were copied if you want to change them or you find issues in the future.
+
 You can find below the XSLT templates that should be overridden in order to accomplish this task: 
- <xsl:template match="*" mode="insertChapterFirstpageStaticContent">
+* **<xsl:template match="*" mode="insertChapterFirstpageStaticContent">**
 The default implementation of this template generated the static text Chapter and the chapter's number on separate rows.
 This template will be changed to generate only the chapter's number.<xsl:template name="processTopicChapter">
 This is the template that process the entire chapter. We'll change the first part of the template, associated with chapter's title and number to generate a table with a row and two cell. The former cell will render the chapter's title and the second will be used for its number.
