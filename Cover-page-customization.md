@@ -26,14 +26,14 @@ To implement this we have made the following customizations:
     the front cover page. To impose a fixed dimension to the background image we have used two 
     Apache FOP extensions **fox:background-image-width** and **fox:background-image-height**.
     
-Declaring PDF2 plugin parameters to specify a certain product
+## Declaring PDF2 plugin parameters to specify a certain product
 
 This customization is used to generate three user manual distribution associated 
-with the following products oXygen XML Editor, oXygen XML Author and oXygen XML Developer. 
+with the following products **oXygen XML Editor**, **oXygen XML Author** and **oXygen XML Developer**. 
 
 Depending on the current published distribution, the logo and background images are different. 
 Therefore, we need an XSLT parameter to identify the current published distribution.
-In this scope, we've declared the oxy-ug-distribution parameter in the 
+In this scope, we've declared the **oxy-ug-distribution** parameter in the 
 com.oxygenxml.pdf2.ug/Customization/fo/xsl/custom.xsl. 
 To make visible this parameter for the DITA ANT process, we have to declare it in the 
 com.oxygenxml.pdf2.ug/plugin.xml and also to use the dita.conductor.pdf2.param DITA PDF2 extension point.
