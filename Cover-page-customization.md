@@ -5,22 +5,22 @@ including product logo and title with custom fonts.
 For the oXygen user manual, we have chosen a pretty simple design that presents 
 the product logo and title drown over a custom background like in the next picture.
 
-![images/cover.png](images/cover.png)
+![Cover Page](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/cover.png)
 
 To implement this we have made the following customizations:
 
 * **Logo and title** 
     
     Logo and title customization is implemented in the 
-    *com.oxygenxml.pdf2.ug/Customization/fo/xsl/front-matter.xsl* stylesheet by 
+    [*com.oxygenxml.pdf2.ug/Customization/fo/xsl/front-matter.xsl*](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/front-matter.xsl) stylesheet by 
     overriding the **createFrontCoverContents** template. 
     
-    This template is used to generate a table with one row with two cells for product's logo
-    and title.
+    This template is used to generate a table with one row. The row has two cells for product's logo
+    and its title.
 * **Cover page background**
 
-    This customization is implemented in the com.oxygenxml.pdf2.ug/Customization/fo/attrs/layout-masters-attr.xsl 
-    stylesheet, see region-body__frontmatter.odd attribute set.
+    This customization is implemented in the [com.oxygenxml.pdf2.ug/Customization/fo/attrs/layout-masters-attr.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/front-matter.xsl) 
+    stylesheet, see **region-body__frontmatter.odd** attribute set.
     
     This attribute set defines the **background-image** property for the **fo:region-body** associated with 
     the front cover page. To impose a fixed dimension to the background image we have used two 
