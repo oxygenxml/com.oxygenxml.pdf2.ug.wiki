@@ -19,7 +19,7 @@ To implement this we have made the following customizations:
     and its title.
 * **Cover page background**
 
-    This customization is implemented in the [com.oxygenxml.pdf2.ug/Customization/fo/attrs/layout-masters-attr.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/front-matter.xsl) 
+    This customization is implemented in the [com.oxygenxml.pdf2.ug/Customization/fo/attrs/layout-masters-attr.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/attrs/layout-masters-attr.xsl) 
     stylesheet, see **region-body__frontmatter.odd** attribute set.
     
     This attribute set defines the **background-image** property for the **fo:region-body** associated with 
