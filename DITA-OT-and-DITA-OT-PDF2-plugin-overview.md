@@ -42,8 +42,8 @@ The DITA to PDF transformation is a multi-step transformation as you can see in 
     * [RenderX XEP] (http://www.renderx.com/tools/xep.html)
 
 ## Requirements, before to start writing your own PDF2 plugin
-As you are notice, there are some technologies that you may want to explore before
-to start writing your own PDF2 customization plugin. 
+As you already noticed, there are some technologies that you may want to explore before
+to start writing your own PDF2 customization plugin: 
 * XSLT
     The majority of the [PDF processing modules](http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html)
     are implemented in XSLT. Also, the most of customizations 
