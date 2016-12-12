@@ -1,4 +1,4 @@
-For the **TOC** and **Index** part we have proposed a small customization. We want to change the color for the **TOC**'s main chapters and for the grouping letter in the Index section.
+For the **TOC** and **Index** part, we intend to make some small changes. We want to change the color for the **TOC**'s main chapters and for the grouping letter in the Index section.
 
 Both customizations are quite easy to implement by specifying the ``color`` XSL-FO property in some attributes sets already defined in the **DITA-OT PDF2** plugin. 
 
