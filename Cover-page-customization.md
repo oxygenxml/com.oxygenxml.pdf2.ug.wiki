@@ -38,7 +38,8 @@ In this scope, we've declared the **oxy-ug-distribution** parameter in the
 To make visible this parameter for the DITA ANT process, it should be also declared in the  
 [com.oxygenxml.pdf2.ug/plugin.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/plugin.xml), see the **dita.conductor.pdf2.param** extension point.
 
-Related informations:
-[DITA-OT Adding parameters to existing XSLT steps](http://www.dita-ot.org/2.4/dev_ref/plugin-xsltparams.html)      
-[XSL-FO fo:region-body formating object](https://www.w3.org/TR/xsl/#fo_region-body)
-[XSL-FO Common Border, Padding, and Background Propertiess](https://www.w3.org/TR/xsl/#common-border-padding-and-background-properties)
+## Related informations
+
+* [DITA-OT Adding parameters to existing XSLT steps](http://www.dita-ot.org/2.4/dev_ref/plugin-xsltparams.html)      
+* [XSL-FO fo:region-body formating object](https://www.w3.org/TR/xsl/#fo_region-body)
+* [XSL-FO Common Border, Padding, and Background Propertiess](https://www.w3.org/TR/xsl/#common-border-padding-and-background-properties)
