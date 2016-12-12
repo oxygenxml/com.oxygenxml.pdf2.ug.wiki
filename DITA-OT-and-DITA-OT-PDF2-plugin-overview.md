@@ -54,10 +54,10 @@ to start writing your own PDF2 customization plugin:
     convers a **XSL-FO** file to **PDF**. 
         
     Very good resources to learn XSL-FO are:
-    ** [XSL, XSL-FO FAQ published on Dave Pawson's site](http://www.dpawson.co.uk/xsl/sect3/)
-    ** [Antenna House XSL&FO Samples](https://www.antennahouse.com/antenna1/xml-to-xsl-fo-stylesheets/)
-    ** [XSL Formatting Objects Tutorial published by RenderX](http://www.renderx.com/tutorial.html)
-    ** [XSL-FO specification](https://www.w3.org/TR/xsl/). 
+    * [XSL, XSL-FO FAQ](http://www.dpawson.co.uk/xsl/sect3/) published on Dave Pawson's site
+    * Antenna House [XSL&FO Samples](https://www.antennahouse.com/antenna1/xml-to-xsl-fo-stylesheets/)
+    * [XSL Formatting Objects Tutorial](http://www.renderx.com/tutorial.html) published by RenderX
+    * [XSL-FO specification](https://www.w3.org/TR/xsl/). 
     
 * DITA-OT PDF2 plugin
 You need to understand how the PDF plugin is organized, how to create a PDF2 plugin.
