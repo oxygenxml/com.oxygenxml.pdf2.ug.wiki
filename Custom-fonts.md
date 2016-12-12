@@ -36,6 +36,7 @@ in the [font-mappings.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/b
 Shortly, this process has the following steps:
 
 1. The XSLT stylesheets used to generate the XSL-FO output contain code like this:
+
     ```
     <xsl:attribute name="font-family">sans-serif</xsl:attribute>
     ```
@@ -43,15 +44,17 @@ Shortly, this process has the following steps:
     It is not a physical font name. 
 2. Therefore, another stage in the PDF generation takes this ``sans-serif`` alias and looks in the ``font-mappings.xml``.
 
-   If it finds a mapping like this:
-        ```
-        <aliases>
-              <alias name="sans-serif">Sans</alias>
-         </aliases>
-        ``` 
+   It finds a mapping like this:
+
+   ```
+   <aliases>
+     <alias name="sans-serif">Sans</alias>
+   </aliases>
+   ``` 
         
 3. Then, it looks to see if the ``Sans`` has a logical-font definition and if so, 
     it will use the physical-font specified there:
+
     ````
     <logical-font name="Sans">
       <physical-font char-set="default">
@@ -61,12 +64,12 @@ Shortly, this process has the following steps:
     </logical-font>
     ````
     You see that the first referenced font is ``Roboto``, so it will be preferred for rendering characters. 
-    If there is any character that cannot be rendered with Roboto, then the next referenced font will be used (Helvetica in our case)
-    and so on.
+    If there is any character that cannot be rendered with ``Roboto``, then the next referenced font will be used (Helvetica in our case) and so on.
      
 
 **Important**:
-If no alias mapping is found for a font-family specified in the XSLT stylesheets, the processing defaults to Helvetica.
+If no alias mapping is found for a **font-family** specified in the XSLT stylesheets, the processing defaults to **Helvetica**.
 
 Related information:
+
 [Font configuration in PDF2](http://www.elovirta.com/2016/02/18/font-configuration-in-pdf2.html)
