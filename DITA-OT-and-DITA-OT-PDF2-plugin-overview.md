@@ -47,13 +47,11 @@ to start writing your own PDF2 customization plugin:
 * **XSLT**
 
     The majority of the [PDF processing modules](http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html)
-    are implemented in XSLT. Also, the most of customizations 
-    requires a good XSLT knowledge. 
-    [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/)
+    are implemented in XSLT. Also, the most of customizations requires a good XSLT knowledge. See [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/).
     
-* XSL-FO
+* **XSL-FO**
     As you can see in the diagram below, the last step of the PDF2 transformation
-    transforms a XSL-FO file to PDF. 
+    convers a **XSL-FO** file to **PDF**. 
         
     Very good resources to learn XSL-FO are:
     ** [XSL, XSL-FO FAQ published on Dave Pawson's site](http://www.dpawson.co.uk/xsl/sect3/)
