@@ -46,6 +46,7 @@ The DITA to PDF transformation is a multiple step transformation as you can see 
 * [DITA 1.3 specification](https://www.oxygenxml.com/dita/1.3/specs/)
 * [DITA-OT 2.4 documentation](http://www.dita-ot.org/2.4/)
 * [DITA-OT Customizing PDF output](http://www.dita-ot.org/2.4/dev_ref/pdf-customization.html)
+
 ### XSLT and XSL-FO
 * [XSL-FO specification](https://www.w3.org/TR/xsl/)
 * [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/)
