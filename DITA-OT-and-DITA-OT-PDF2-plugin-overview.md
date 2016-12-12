@@ -41,13 +41,31 @@ The DITA to PDF transformation is a multi-step transformation as you can see in 
     * [Antenna House](https://www.antennahouse.com/antenna1/)
     * [RenderX XEP] (http://www.renderx.com/tools/xep.html)
 
-## Related Information:
-### DITA and DITA-OT
-* [DITA 1.3 specification](https://www.oxygenxml.com/dita/1.3/specs/)
-* [DITA-OT 2.4 documentation](http://www.dita-ot.org/2.4/)
-* [DITA-OT Customizing PDF output](http://www.dita-ot.org/2.4/dev_ref/pdf-customization.html)
+## Requirements, before to start writing your own PDF2 plugin
+As you are notice, there are some technologies that you may want to explore before
+to start writing your own PDF2 customization plugin. 
+* XSLT
+    The majority of the [PDF processing modules](http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html)
+    are implemented in XSLT. Also, the most of customizations 
+    requires a good XSLT knowledge. 
+    [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/)
+    
+* XSL-FO
+    As you can see in the diagram below, the last step of the PDF2 transformation
+    transforms a XSL-FO file to PDF. 
+        
+    Very good resources to learn XSL-FO are:
+    ** [XSL, XSL-FO FAQ published on Dave Pawson's site](http://www.dpawson.co.uk/xsl/sect3/)
+    ** [Antenna House XSL&FO Samples](https://www.antennahouse.com/antenna1/xml-to-xsl-fo-stylesheets/)
+    ** [XSL Formatting Objects Tutorial published by RenderX](http://www.renderx.com/tutorial.html)
+    ** [XSL-FO specification](https://www.w3.org/TR/xsl/). 
+    
+* DITA-OT PDF2 plugin
+You need to understand how the PDF plugin is organized, how to create a PDF2 plugin.
+A good starting point can be found here: [DITA-OT Customizing PDF output](http://www.dita-ot.org/2.4/dev_ref/pdf-customization.html)
 
-### XSLT and XSL-FO
-* [XSL-FO specification](https://www.w3.org/TR/xsl/)
-* [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/)
-* [XSL, XSL-FO FAQ](http://www.dpawson.co.uk/xsl/sect3/)
+Also, whenever you have a problem regarding to the PDF transformation you can browse
+or put question on the [DITA Users List](https://groups.yahoo.com/neo/groups/dita-users/info)
+
+Because you are customizing the PDF transformation for DITA document, 
+you may be interested on the [DITA 1.3 specification](https://www.oxygenxml.com/dita/1.3/specs/).
