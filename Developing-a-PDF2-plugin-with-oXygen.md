@@ -3,7 +3,7 @@ This topic contains some tips you might find useful when you develop an PDF2 cus
 ## Display the PDF transformation output console
 
 The PDF transformation console is hidden by default because the majority of users are not interested by the information displayed here. But, in case when you want to analyze or understand how the PDF2 plugin works this 
-console contains very useful information. You can display this console by going to the **Preferences / DITA** option page and select **Always** for **Show Console** Output option.
+console contains very useful information. You can display this console by going to the **Preferences / DITA** option page and select **Always** for the **Show Console Output** option.
 ![PDF console](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/pdf-console.png)
 ## Detect and set the XSLT master files for PDF2 plugin
 
