@@ -59,8 +59,9 @@ to start writing your own PDF2 customization plugin:
     * [XSL Formatting Objects Tutorial](http://www.renderx.com/tutorial.html) published by RenderX
     * [XSL-FO specification](https://www.w3.org/TR/xsl/). 
     
-* DITA-OT PDF2 plugin
-You need to understand how the PDF plugin is organized, how to create a PDF2 plugin.
+* **DITA-OT PDF2 plugin**
+
+    You need to understand how the PDF plugin is organized, how to create a PDF2 plugin.
 A good starting point can be found here: [DITA-OT Customizing PDF output](http://www.dita-ot.org/2.4/dev_ref/pdf-customization.html)
 
 Also, whenever you have a problem regarding to the PDF transformation you can browse
