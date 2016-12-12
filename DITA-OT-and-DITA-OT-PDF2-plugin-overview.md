@@ -12,7 +12,7 @@
 
 The **DITA-OT** processor comes bundle with several plugins including the **DITA-OT PDF2** plugin. Like **DITA-OT**, the DITA-OT PDF2 plugin is implemented in Java, Ant and XSLT.
 
-The DITA to PDF transformation is a multiple step transformation as you can see in the next diagram:
+The DITA to PDF transformation is a multi-step transformation as you can see in the next diagram:
 ![](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/pdf2_plugin_overview.png)
 
 * **DITA-OT pre-processing steps**
