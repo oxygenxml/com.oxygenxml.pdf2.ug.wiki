@@ -13,7 +13,7 @@ About the PDF customization, there are many customizations that can be done. Thi
 
 This customization covers the next sections:
 
-1. **Custom fonts**
+1. [Custom fonts](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Custom-fonts)
 
      Almost all companies have a set of fonts that they currently use and 
      they want to use these fonts for PDF documents too.
