@@ -64,8 +64,8 @@ to start writing your own PDF2 customization plugin:
     You need to understand how the PDF plugin is organized, how to create a PDF2 plugin.
 A good starting point can be found here: [DITA-OT Customizing PDF output](http://www.dita-ot.org/2.4/dev_ref/pdf-customization.html)
 
-Also, whenever you have a problem regarding to the PDF transformation you can browse
+    Also, whenever you have a problem regarding to the PDF transformation you can browse
 or put question on the [DITA Users List](https://groups.yahoo.com/neo/groups/dita-users/info)
 
-Because you are customizing the PDF transformation for DITA document, 
+    Because you are customizing the PDF transformation for DITA document, 
 you may be interested on the [DITA 1.3 specification](https://www.oxygenxml.com/dita/1.3/specs/).
