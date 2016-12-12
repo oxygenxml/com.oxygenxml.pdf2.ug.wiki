@@ -41,11 +41,12 @@ The DITA to PDF transformation is a multiple step transformation as you can see 
     * [Antenna House](https://www.antennahouse.com/antenna1/)
     * [RenderX XEP] (http://www.renderx.com/tools/xep.html)
 
-Related links:
-DITA 1.3 specification
-XSL-FO specification
-XSLT 2.0 specification
-
-DITA-OT Documentation 
-http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html
-http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html
+## Related Information:
+### DITA and DITA-OT
+* [DITA 1.3 specification](https://www.oxygenxml.com/dita/1.3/specs/)
+* [DITA-OT 2.4 documentation](http://www.dita-ot.org/2.4/)
+* [DITA-OT Customizing PDF output](http://www.dita-ot.org/2.4/dev_ref/pdf-customization.html)
+### XSLT and XSL-FO
+* [XSL-FO specification](https://www.w3.org/TR/xsl/)
+* [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/)
+* [XSL, XSL-FO FAQ](http://www.dpawson.co.uk/xsl/sect3/)
