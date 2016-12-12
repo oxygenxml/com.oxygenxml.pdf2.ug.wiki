@@ -1,6 +1,6 @@
 ## DITA-OT
 
-**DITA-OT** is an open-source publishing engine for XML content authored in DITA. It takes a set of DITA files as input and transform them in various outputs like:
+**DITA-OT** is an open-source publishing engine for XML content authored in DITA. It takes a set of **DITA** files as input and transform them in various outputs like:
 * HTML5 or XHTML
 * PDF
 * Eclipse Help
@@ -15,7 +15,7 @@ The **DITA-OT** processor comes bundle with several plugins including the **DITA
 The DITA to PDF transformation is a multiple step transformation as you can see in the next diagram:
 ![](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/pdf2_plugin_overview.png)
 
-* DITA-OT pre-processing steps
+* **DITA-OT pre-processing steps**
   The pre-processing steps typically runs at the beginning of every DITA-OT 
   transformation. At the end, they produce a _merged.xml merged file 
   that includes all referenced topics. You can read more about the pre-processing steps in the DITA-OT documentation 
