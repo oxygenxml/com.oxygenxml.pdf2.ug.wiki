@@ -9,7 +9,7 @@ This project uses [Travis CI](https://travis-ci.org/) for continuous integration
 
 
 ## Customizations covered here
-About the PDF customization, there are many customizations that can be done. This customization covers only few of them, but it is more important to understand how to make a customization, what are the requirements for this and where to search for more information. If you understand this, it will be quite easy for everyone to customize other part of the PDF.    
+About the PDF customization, there are many customizations that can be done. This plugin covers only few of them, but it is more important to understand how to make a customization, what are the requirements for this and where to search for more information. If you understand this, it will be quite easy for everyone to customize other parts of the PDF.    
 
 This customization covers the next sections:
 
