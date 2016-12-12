@@ -67,5 +67,5 @@ A good starting point can be found here: [DITA-OT Customizing PDF output](http:/
     Also, whenever you have a problem regarding to the PDF transformation you can browse
 or put question on the [DITA Users List](https://groups.yahoo.com/neo/groups/dita-users/info)
 
-    Because you are customizing the PDF transformation for DITA document, 
+    Because you are customizing the PDF transformation for DITA documents, 
 you may be interested on the [DITA 1.3 specification](https://www.oxygenxml.com/dita/1.3/specs/).
