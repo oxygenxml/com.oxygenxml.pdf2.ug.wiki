@@ -2,5 +2,6 @@
 2. [Developing a PDF2 plugin with oXygen](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Developing-a-PDF2-plugin-with-oXygen)
 3. [Custom fonts](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Custom-fonts)
 3. [Cover page customization](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Cover-page-customization)
+4. [Page headers and footers](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Page-headers-and-footers)
 4. [Customizing the chapter's first page](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Customizing-the-chapter's-first-page)
 5. [TOC and Index part](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/TOC-and-Index-part)
