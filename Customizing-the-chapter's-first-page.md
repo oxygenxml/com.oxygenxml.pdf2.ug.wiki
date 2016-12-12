@@ -1,4 +1,4 @@
-This topic describes a customization for DITA-OT PDF2 plugin to change the layout of the chapter's first page.
+This topic describes how to change the layout of the chapter's first page.
 
 By default, the DITA-OT PDF2 plugin generates the chapter's first page with the next layout:
 [[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/chapter_first_page.PNG|alt=octocat]]
