@@ -14,33 +14,25 @@ You can view all these customizations by looking to the [com.oxygenxml.pdf2.ug/C
 
 ## Page numbering
 
-By default, the PDF produced DITA-OT PDF2 transformation uses a double sided page numbering style. 
-This means that chapters will alsways start on odd pages. 
-Also, blank pages will be added in case when the number of pages for a chapter is even.
+The default PDF produced **DITA-OT PDF2** transformation uses a double sided page numbering style. 
+This means that chapters will always start on odd pages. Also, blank pages will be added in case when the number of pages for a chapter is NOT even.
 
-This behavior is useful when you want to print a PDF book, but it can be anoying 
-when you use the PDF only to read with a PDF reader application.
+This behavior is useful when you want to print a PDF book, but it can be annoying when you publish the PDF only to be read with a PDF reader application.
 
-This behavior is implemented in the XSL-FO by setting the **force-page-count="even"** 
-attribute on the **fo:page-sequence** element.  
+This behavior is implemented in **XSL-FO** by setting the ``force-page-count="even"`` attribute on the ``fo:page-sequence`` element.  
 
-To see the default implementation search for **__force__page__count** attribute set
-in the **org.dita.pdf2/cfg/fo/attrs/commons-attr.xsl** stylesheet.
+To see the default implementation search for ``__force__page__count`` attribute set
+in the ``org.dita.pdf2/cfg/fo/attrs/commons-attr.xsl`` stylesheet.
 
-In our customization we'll emit the **force-page-count** attribute 
-to **auto**, case when no blank pages are emited. 
-See implementation in Customization/fo/attrs/commons-attr.xsl.
+In our customization, we'll emit the **force-page-count** attribute 
+to **auto**, case when no blank pages are emmited. See implementation in [Customization/fo/attrs/commons-attr.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/attrs/commons-attr.xsl).
 
-## Reseting page numbering on first chapter
-About the page numbering we want to use two different styles. 
-In the first part of the user manual that includes the TOC, 
-we want to use roman digits and after that we want to 
-reset page numbering and use the arabic digits.
+## Resetting page numbering on first chapter
+About the page numbering we want to use two different styles. In the first part of the user manual that includes the TOC, we want to use Roman digits and after that we want to reset page numbering and use the Arabic digits.
 
-To reset the page numbers in XSL-FO, the initial-page-number attribute should be 
-specified on the fo:page-sequence element. 
-See the entire customization in the startPageNumbering template from the
-com.oxygenxml.pdf2.ug/Customization/fo/xsl/commons.xsl stylesheet.
+To reset the page numbers in XSL-FO, the ``initial-page-number`` attribute should be specified on the ``fo:page-sequence`` element. 
+
+See the entire customization in the ``startPageNumbering`` template from the [com.oxygenxml.pdf2.ug/Customization/fo/xsl/commons.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/commons.xsl) stylesheet.
 
 Related information:
 
