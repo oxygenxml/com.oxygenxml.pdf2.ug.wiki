@@ -35,4 +35,4 @@ to the ``fo/attrs/custom.xsl`` stylesheet from your customization.
 
 Please see more details about this mechanism in the [PDF plug-in structure](http://www.dita-ot.org/2.4/dev_ref/pdf-plugin-structure.html) topic from the DITA-OT documentation.
 
-You can specify this XML Catalog, [Customization/catalog.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/catalog.xml) , in oXygen by going to 'XML / XML Catalog' options page.
+You can specify this XML Catalog, [Customization/catalog.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/catalog.xml) , in oXygen by going to the **XML / XML Catalog** options page.
