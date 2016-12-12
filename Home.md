@@ -1,6 +1,6 @@
 The scope of this plugin is to help people that want to start writing a **PDF2 customization plugin**. 
 Before to start developing, it is better to understand how the plugin is organized, 
-what technologies are implied by this, where to check for more information.
+what technologies you need to know, where to check for more information.
 
 This project uses [Travis CI](https://travis-ci.org/) for continuous integration, so a PDF sample is generated whenever the customization was changed. You can view the result of this customization by opening the last generated PDFs:
 * [oXygen XML Editor User Manual](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/gh-pages/oXygen-ug/editor/UserManual.pdf)
