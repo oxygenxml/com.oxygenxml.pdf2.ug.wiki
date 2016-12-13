@@ -50,7 +50,8 @@ to start writing your own PDF2 customization plugin:
     are implemented in XSLT. Also, the most of customizations requires a good XSLT knowledge. See [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/).
     
 * **XSL-FO**
-    As you can see in the diagram below, the last step of the PDF2 transformation
+
+    As you can see in the diagram above, the last step of the PDF2 transformation
     convers a **XSL-FO** file to **PDF**. 
         
     Very good resources to learn XSL-FO are:
