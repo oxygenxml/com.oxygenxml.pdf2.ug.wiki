@@ -3,7 +3,7 @@ want to implement because every company wants a custom design for the first page
 including product logo and title with custom fonts.
 
 For the oXygen user manual, we have chosen a pretty simple design that presents 
-the product logo and title drown over a custom background like in the next picture.
+the product logo and title drawn over a custom background like in the next figure:
 
 ![Cover Page](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/cover.png)
 
