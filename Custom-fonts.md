@@ -1,5 +1,5 @@
 Changing the fonts is one of the most common customization issue when configuring the PDF output. 
-The majority of companies use a set of fonts in their documents, and they want to use the same fonts in PDF.
+If you use a set of custom fonts in your documents you will probably to re-use those custom fonts in the generated PDF output.
 
 In our case, we'll use the [Google Roboto](https://fonts.google.com/specimen/Roboto) font. The resources associated with this font are located in the ``fonts`` directory.
 
