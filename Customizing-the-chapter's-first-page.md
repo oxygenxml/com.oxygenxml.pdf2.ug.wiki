@@ -26,7 +26,7 @@ This template will be changed to generate only the chapter's number.
 
     This template is used to generate the **MINITOC** area. In the left part the links to chapter's topics are presented and in the right part the chapter's content is presented.
 
-    We'll change this template to generate the both areas one after another like in the next picture:
+    We'll change this template to generate both areas one after another like in the next figure:
     [[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/minitoc_transform.PNG]]
 
 You can see all these changes on the GITHUB project associated with this customization: [com.oxygenxml.pdf2.ug/Customization/fo/xsl/commons.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/commons.xsl).
