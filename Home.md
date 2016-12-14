@@ -3,7 +3,7 @@ Before starting development, it is better to understand how the plugin is organi
 what technologies you need to know, where to check for more information.
 
 ## Customizations covered here
-PDF output can be customized in any number of ways. This plugin covers only few of them, but it is more important to understand how to make a customization, what are the requirements for this and where to search for more information. If you understand this, it will be quite easy for everyone to customize other parts of the PDF.    
+PDF output can be customized in any number of ways. This plugin covers only few of them, but it is more important to understand how to make a customization, what are the requirements for this and where to search for more information. If you understand this, it will be quite easy for you to customize other parts of the PDF.    
 
 This customization covers the next sections:
 
