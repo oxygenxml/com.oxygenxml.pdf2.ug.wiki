@@ -22,7 +22,7 @@ This template will be changed to generate only the chapter's number.
     [[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/chapter_number_transform.png]]
     In the same way, we'll override other XSLT templates like **processTopicNotices**, **processTopicAppendix** or **processFrontMatterTopic** because they are used for top level topics like **notices**, **appendix** allowed in a DITA bookmap. These topics have a similar rendering like chapter.
 
-* `<xsl:template match="\*" mode="createMiniToc">`
+* `<xsl:template match="/*" mode="createMiniToc">`
 
     This template is used to generate the **MINITOC** area. In the left part are presented links to chapter's topics and in the right part is presented the chapter's content. 
 
