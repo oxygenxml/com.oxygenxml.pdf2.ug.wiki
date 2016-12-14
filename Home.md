@@ -1,5 +1,5 @@
 The scope of this plugin is to help people that want to start writing a **PDF customization plugin**. 
-Before to start developing, it is better to understand how the plugin is organized, 
+Before starting development, it is better to understand how the plugin is organized, 
 what technologies you need to know, where to check for more information.
 
 ## Customizations covered here
