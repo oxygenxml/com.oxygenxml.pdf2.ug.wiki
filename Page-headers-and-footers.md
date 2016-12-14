@@ -14,7 +14,7 @@ You can view all these customizations by looking to the [com.oxygenxml.pdf2.ug/C
 
 ## Page numbering
 
-The default PDF produced **DITA-OT PDF2** transformation uses a double sided page numbering style. 
+The default PDF produced **DITA-OT PDF** transformation uses a double sided page numbering style. 
 This means that chapters will always start on odd pages. Also, blank pages will be added in case when the number of pages for a chapter is NOT even.
 
 This behavior is useful when you want to print a PDF book, but it can be annoying when you publish the PDF only to be read with a PDF reader application.

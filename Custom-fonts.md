@@ -26,9 +26,9 @@ section from the Apache FOP documentation.
 
 In our customization, the Apache FOP configuration file is named [fop.xconf](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/fop.xconf) and it is located in the project root directory, .
 
-## Customize the PDF2 plugin to use the Roboto font
+## Customize the PDF plugin to use the Roboto font
 
-The PDF2 plugin uses a font mapping mechanism which basically means that you don't refer 
+The PDF plugin uses a font mapping mechanism which basically means that you don't refer 
 physical fonts in your XSL-FO file. Instead, in the XSL-FO file you will use logical fonts, 
 or aliases, and they will be replaced with references to the physical fonts by looking 
 in the [font-mappings.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/font-mappings.xml) file which is located in the ``Customization/fo/`` folder.
@@ -72,4 +72,4 @@ If no alias mapping is found for a **font-family** specified in the XSLT stylesh
 
 Related information:
 
-[Font configuration in PDF2](http://www.elovirta.com/2016/02/18/font-configuration-in-pdf2.html)
+[Font configuration in PDF](http://www.elovirta.com/2016/02/18/font-configuration-in-pdf2.html)

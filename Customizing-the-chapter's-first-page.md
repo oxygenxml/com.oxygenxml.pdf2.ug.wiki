@@ -1,6 +1,6 @@
 This topic describes how to change the layout of the chapter's first page.
 
-By default, the DITA-OT PDF2 plugin generates the chapter's first page with the next layout:
+By default, the DITA-OT PDF plugin generates the chapter's first page with the next layout:
 [[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/chapter_first_page.PNG|alt=octocat]]
 
 The first two lines presents a static label **Chapter** followed by the chapter's number. On the next line is displayed the chapter's title. After the chapter's title, the available space is divided in two columns. On the first column are presented the links to chapter's topics, this area is known as **MINITOC**. On the second column is presented the chapter's short description followed by the chapter's content.

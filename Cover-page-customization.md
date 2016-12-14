@@ -26,7 +26,7 @@ To implement this we have made the following customizations:
     the front cover page. To impose a fixed dimension to the background image we have used two 
     Apache FOP extensions **fox:background-image-width** and **fox:background-image-height**.
     
-## Declaring PDF2 plugin parameters to specify a certain product
+## Declaring PDF plugin parameters to specify a certain product
 
 This customization is used to generate three user manual distribution associated 
 with the following products **oXygen XML Editor**, **oXygen XML Author** and **oXygen XML Developer**. 

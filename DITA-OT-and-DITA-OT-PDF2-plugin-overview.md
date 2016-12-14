@@ -8,9 +8,9 @@
 
 **DITA-OT** has an extensible plug-in mechanism that allows you to add your own transformations and customize the default output.
 
-## DITA-OT PDF2 plugin
+## DITA-OT PDF plugin
 
-The **DITA-OT** processor comes bundle with several plugins including the **DITA-OT PDF2** plugin. Like **DITA-OT**, the DITA-OT PDF2 plugin is implemented in Java, Ant and XSLT.
+The **DITA-OT** processor comes bundle with several plugins including the **DITA-OT PDF** plugin. Like **DITA-OT**, the DITA-OT PDF plugin is implemented in Java, Ant and XSLT.
 
 The DITA to PDF transformation is a multi-step transformation as you can see in the next diagram:
 ![](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/pdf2_plugin_overview.png)
@@ -21,10 +21,10 @@ The DITA to PDF transformation is a multi-step transformation as you can see in 
   transformation. At the end, they produce a ``_merged.xml`` merged file 
   that includes all referenced topics. You can read more about the pre-processing steps in the [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html).
 
-* **PDF2 plugin processing steps**
+* **PDF plugin processing steps**
 
     These steps are converting the ``_merged.xml`` file to the ``topic.fo`` XSL-FO file. 
-    They are part of the PDF2 plugin and all of they are described in the 
+    They are part of the PDF plugin and all of they are described in the 
     [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html).
      
     The most important step is ``transform.topic2fo.main`` implemented with an XSLT transformation.
@@ -41,9 +41,9 @@ The DITA to PDF transformation is a multi-step transformation as you can see in 
     * [Antenna House](https://www.antennahouse.com/antenna1/)
     * [RenderX XEP] (http://www.renderx.com/tools/xep.html)
 
-## Requirements, before to start writing your own PDF2 plugin
+## Requirements, before to start writing your own PDF plugin
 As you already noticed, there are some technologies that you may want to explore before
-to start writing your own PDF2 customization plugin: 
+to start writing your own PDF customization plugin: 
 * **XSLT**
 
     The majority of the [PDF processing modules](http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html)
@@ -51,7 +51,7 @@ to start writing your own PDF2 customization plugin:
     
 * **XSL-FO**
 
-    As you can see in the diagram above, the last step of the PDF2 transformation
+    As you can see in the diagram above, the last step of the PDF transformation
     convers a **XSL-FO** file to **PDF**. 
         
     Very good resources to learn XSL-FO are:
@@ -60,9 +60,9 @@ to start writing your own PDF2 customization plugin:
     * [XSL Formatting Objects Tutorial](http://www.renderx.com/tutorial.html) published by RenderX
     * [XSL-FO specification](https://www.w3.org/TR/xsl/). 
     
-* **DITA-OT PDF2 plugin**
+* **DITA-OT PDF plugin**
 
-    You need to understand how the PDF plugin is organized, how to create a PDF2 plugin.
+    You need to understand how the PDF plugin is organized, how to create a PDF plugin.
 A good starting point can be found here: [DITA-OT Customizing PDF output](http://www.dita-ot.org/2.4/dev_ref/pdf-customization.html)
 
     Also, whenever you have a problem regarding to the PDF transformation you can browse

@@ -1,6 +1,6 @@
 1. [Home](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki)
-2. [DITA-OT and DITA-OT PDF2 plugin overview](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/DITA-OT-and-DITA-OT-PDF2-plugin-overview)
-3. [Developing a PDF2 plugin with oXygen](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Developing-a-PDF2-plugin-with-oXygen)
+2. [DITA-OT and DITA-OT PDF plugin overview](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/DITA-OT-and-DITA-OT-PDF2-plugin-overview)
+3. [Developing a PDF plugin with oXygen](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Developing-a-PDF2-plugin-with-oXygen)
 4. [Custom fonts](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Custom-fonts)
 5. [Cover page customization](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Cover-page-customization)
 6. [Page headers and footers](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Page-headers-and-footers)
