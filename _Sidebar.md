@@ -4,5 +4,5 @@
 4. [Custom fonts](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Custom-fonts)
 5. [Cover page customization](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Cover-page-customization)
 6. [Page headers and footers](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Page-headers-and-footers)
-7. [Customizing the chapter's first page](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Customizing-the-chapter's-first-page)
+7. [Customizing the first page of the chapter](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Customizing-the-first-page-of-the-chapter)
 8. [TOC and Index part](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/TOC-and-Index-part)
