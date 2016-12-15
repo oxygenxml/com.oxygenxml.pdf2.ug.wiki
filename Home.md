@@ -19,6 +19,7 @@ This customization covers the following sections:
 3. [Page headers and footers](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Page-headers-and-footers)
      
      The DITA-OT PDF plugin generates chapter's title and page number in the header. 
+
      We'll see how to move them to the footer and also other small customizations.
 
 4. [First page in a chapter](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Customizing-the-chapter's-first-page)
