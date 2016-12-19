@@ -19,7 +19,7 @@ The DITA to PDF transformation is a multi-step transformation, as you can see in
 
     The pre-processing steps typically run at the beginning of every DITA-OT 
   transformation. At the end, they produce a ``_merged.xml`` file 
-  that contains all referenced topics merged into one xml file. You can read more about the pre-processing steps in the [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html).
+  that contains all referenced topics merged into one XML file. You can read more about the pre-processing steps in the [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html).
 
 * **PDF plugin processing steps**
 
@@ -35,7 +35,7 @@ The DITA to PDF transformation is a multi-step transformation, as you can see in
 
 * **XSL-FO to PDF step**
     
-    This step processes the ``topic.fo`` XSL-FO file and converts it to the final PDF output file. 
+    This step processes the ``topic.fo`` XSL-FO file and converts it to the final PDF output. 
     There are three XSL-FO processors that you can use for this step:
     * [Apache FOP](https://xmlgraphics.apache.org/fop/) - (This is what we used in our customization)
     * [Antenna House](https://www.antennahouse.com/antenna1/)
@@ -47,14 +47,14 @@ starting to create your own PDF customization plugin:
 * **XSLT**
 
     The majority of the [PDF processing modules](http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html)
-    are implemented in XSLT. Also, most of the customizations requires good XSLT knowledge. See the [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/).
+    are implemented in XSLT. Also, most of the customizations requires good knowledge of XSLT. See the [XSLT 2.0 specification](https://www.w3.org/TR/xslt20/).
     
 * **XSL-FO**
 
     As you can see in the diagram above, the last step of the PDF transformation
     converts an **XSL-FO** file to **PDF** output. 
         
-    Here are some good resources to help you learn XSL-FO:
+    Here are some good resources to help you learn about XSL-FO:
     * [XSL, XSL-FO FAQ](http://www.dpawson.co.uk/xsl/sect3/) published on Dave Pawson's site
     * Antenna House [XSL&FO Samples](https://www.antennahouse.com/antenna1/xml-to-xsl-fo-stylesheets/)
     * [XSL Formatting Objects Tutorial](http://www.renderx.com/tutorial.html) published by RenderX
