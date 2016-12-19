@@ -33,10 +33,9 @@ Each of the published distributions have different logos and background images.
 Therefore, we need an XSLT parameter to identify the current published distribution.
 In this scope, we've declared the **oxy-ug-distribution** parameter in the 
 [com.oxygenxml.pdf2.ug/Customization/fo/xsl/custom.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/custom.xsl) stylesheet. 
-To make this parameter available for the DITA ANT process, it should be also declared in the  
-[com.oxygenxml.pdf2.ug/plugin.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/plugin.xml), see the **dita.conductor.pdf2.param** extension point.
+To make this parameter available for the DITA ANT process, it should be also declared in com.oxygenxml.pdf2.ug/plugin.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/plugin.xml) (see the **dita.conductor.pdf2.param** extension point).
 
-## Related informations
+## Related information:
 
 * [DITA-OT Adding parameters to existing XSLT steps](http://www.dita-ot.org/2.4/dev_ref/plugin-xsltparams.html)      
 * [XSL-FO fo:region-body formating object](https://www.w3.org/TR/xsl/#fo_region-body)
