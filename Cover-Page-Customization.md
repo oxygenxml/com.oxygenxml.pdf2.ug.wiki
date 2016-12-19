@@ -1,5 +1,4 @@
-Cover page customization might be the first customization that you might 
-want to implement since most companies want a custom design for the first page, 
+The cover page for the PDF output might be the first thing you want to customize since most companies want a custom design for the first page, 
 such as a unique logo and a title with custom fonts.
 
 For the oXygen XML Editor user manual, we have chosen a pretty simple design with our logo and a specific title in front of a custom background:
