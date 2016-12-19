@@ -1,11 +1,11 @@
-Changing the fonts is one of the most common customization issue when configuring the PDF output. 
-If you use a set of custom fonts in your documents you will probably to re-use those custom fonts in the generated PDF output.
+Changing the font is one of the most common customizations when configuring PDF output. 
+If you use a set of custom fonts in your documents, you probably re-use those same fonts in the generated PDF output.
 
 In our case, we'll use the [Google Roboto](https://fonts.google.com/specimen/Roboto) font. The resources associated with this font are located in the ``fonts`` directory.
 
 ## Configuring the Apache FOP to use the Roboto font
 
-The **Apache FOP** processor allows you to specify a directory for fonts. Moreover, you can configure it to scan recursively this fonts directory. 
+The **Apache FOP** processor allows you to specify a directory for fonts. Moreover, you can configure it to scan this fonts directory recursively. 
 
 This is possible through the Apache FOP configuration file, in the *fonts* section:
 ```
@@ -24,16 +24,16 @@ This is possible through the Apache FOP configuration file, in the *fonts* secti
 See more details in the [Bulk Font Configuration](https://xmlgraphics.apache.org/fop/2.1/fonts.html#bulk) 
 section from the Apache FOP documentation.
 
-In our customization, the Apache FOP configuration file is named [fop.xconf](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/fop.xconf) and it is located in the project root directory, .
+In our customization, the Apache FOP configuration file is named [fop.xconf](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/fop.xconf) and it is located in the project root directory.
 
-## Customize the PDF plugin to use the Roboto font
+## Customizing the PDF plugin to use the Roboto font
 
-The PDF plugin uses a font mapping mechanism which basically means that you don't refer 
-physical fonts in your XSL-FO file. Instead, in the XSL-FO file you will use logical fonts, 
-or aliases, and they will be replaced with references to the physical fonts by looking 
-in the [font-mappings.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/font-mappings.xml) file which is located in the ``Customization/fo/`` folder.
+The PDF plugin uses a font mapping mechanism, which basically means that you don't reference 
+physical fonts in your XSL-FO file. Instead, in the XSL-FO file, you will use logical fonts 
+(or aliases) and they will be replaced with references to the physical fonts by looking 
+in the [font-mappings.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/font-mappings.xml) file that is located in the ``Customization/fo/`` folder.
 
-Shortly, this process has the following steps:
+Here is the process:
 
 1. The XSLT stylesheets used to generate the XSL-FO output contain code like this:
 
@@ -42,7 +42,7 @@ Shortly, this process has the following steps:
     ```
     The font-family is defined to be ``sans-serif``, but ``sans-serif`` is just an alias. 
     It is not a physical font name. 
-2. Therefore, another stage in the PDF generation takes this ``sans-serif`` alias and looks in the ``font-mappings.xml``.
+2. Therefore, another stage in the PDF generation uses this ``sans-serif`` alias and searches for it in the ``font-mappings.xml`` file.
 
    It finds a mapping like this:
 
@@ -52,7 +52,7 @@ Shortly, this process has the following steps:
    </aliases>
    ``` 
         
-3. Then, it looks to see if the ``Sans`` has a logical-font definition and if so, 
+3. Then, it determines if ``Sans`` has a logical-font definition and if so, 
     it will use the physical-font specified there:
 
     ````
@@ -63,8 +63,8 @@ Shortly, this process has the following steps:
     ............
     </logical-font>
     ````
-    You see that the first referenced font is ``Roboto``, so it will be preferred for rendering characters. 
-    If there is any character that cannot be rendered with ``Roboto``, then the next referenced font will be used (Helvetica in our case) and so on.
+    Notice that the first referenced font is ``Roboto``, so it will be preferred for rendering characters. 
+    If there is a character that cannot be rendered with ``Roboto``, then the next referenced font will be used (Helvetica in our case) and so on.
      
 
 **Important**:
