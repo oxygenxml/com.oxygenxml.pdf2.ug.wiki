@@ -9,23 +9,23 @@ This plugin includes the following customizations for particular parts of the PD
 
 1. [Custom fonts](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Custom-fonts)
 
-     This customization show you how to use your own custom fonts in the PDF output.
+     This customization shows you how to use your own custom fonts in the PDF output.
       
 2. [Cover page](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Cover-page-customization)
 
-     This customization show you how to add your own logo and configure the colors for the PDF's cover page.
+     This customization shows you how to add your own logo and configure the colors for the PDF's cover page.
      
 3. [Page headers and footers](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Page-headers-and-footers)
      
-     By default, the DITA-OT PDF plugin generates the chapter's title and page number in the header area. This customization shows you how to move them to the footer area as well as some other small customizations.
+     By default, the DITA-OT PDF plugin generates chapter titles and page numbers in the header area. This customization shows you how to move them to the footer area as well as some other small customizations.
 
 4. [First page in a chapter](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Customizing-the-chapter's-first-page)
      
-     This customization show you how to change the layout of the first page in each chapter.
+     This customization shows you how to change the layout of the first page in each chapter.
 
 5. [TOC and Index](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/TOC-and-Index-part)
      
-     This customization show you how to change the color for the chapter title in the **Table of Contents** and the grouping letter in the **Index**.
+     This customization shows you how to change the color for the chapter title in the **Table of Contents** and the grouping letter in the **Index**.
 
 This project uses [Travis CI](https://travis-ci.org/) for continuous integration, so a PDF sample is generated whenever the customization is modified. You can view the results of this customization by opening one of the following recently generated PDFs:
 * [oXygen XML Editor User Manual](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/gh-pages/oXygen-ug/editor/UserManual.pdf)
