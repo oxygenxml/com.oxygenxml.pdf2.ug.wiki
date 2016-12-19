@@ -19,7 +19,7 @@ The DITA to PDF transformation is a multi-step transformation, as you can see in
 
     The pre-processing steps typically run at the beginning of every DITA-OT 
   transformation. At the end, they produce a ``_merged.xml`` file 
-  that contains all referenced topics. You can read more about the pre-processing steps in the [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html).
+  that contains all referenced topics merged into one xml file. You can read more about the pre-processing steps in the [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html).
 
 * **PDF plugin processing steps**
 
