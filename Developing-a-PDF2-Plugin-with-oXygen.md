@@ -21,8 +21,8 @@ select the stylesheets with a ``_template.xsl`` prefix because they are not vali
 
 ## Add the XML Catalog from PDF customization in oXygen
 
-The XML Catalog from PDF customization is used to redirect the URLs within the PDF plugin to the resources included in your customization. Below, you can see how the ``cfg:fo/attrs/custom.xsl`` URI is redirected 
-to the ``fo/attrs/custom.xsl`` stylesheet from your customization. 
+The XML Catalog from a PDF customization is used to redirect the URLs within the PDF plugin to the resources included in your customization. Below, you can see how the ``cfg:fo/attrs/custom.xsl`` URI is redirected 
+to the ``fo/attrs/custom.xsl`` stylesheet from a customization. 
 
 ```
 <!-- Custom attributes entry -->
@@ -32,6 +32,6 @@ to the ``fo/attrs/custom.xsl`` stylesheet from your customization.
 <uri name="cfg:fo/xsl/custom.xsl" uri="fo/xsl/custom.xsl"/>
 ```
 
-Please see more details about this mechanism in the [PDF plug-in structure](http://www.dita-ot.org/2.4/dev_ref/pdf-plugin-structure.html) topic from the DITA-OT documentation.
+For more details about this mechanism, see the [PDF plug-in structure](http://www.dita-ot.org/2.4/dev_ref/pdf-plugin-structure.html) topic from the DITA-OT documentation.
 
-You can specify this XML Catalog, [Customization/catalog.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/catalog.xml) , in oXygen by going to the **XML / XML Catalog** options page.
+In oXygen XML Editor, you can specify this XML Catalog [Customization/catalog.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/catalog.xml) in **Options/Preferences/XML/XML Catalog**.
