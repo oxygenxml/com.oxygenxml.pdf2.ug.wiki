@@ -35,9 +35,9 @@ The DITA to PDF transformation is a multi-step transformation, as you can see in
 
 * **XSL-FO to PDF step**
     
-    This step outputs the final PDF file by processing the ``topic.fo`` XSL-FO file. 
-    There are three XSL-FO processor that you can use in this step:
-    * [Apache FOP](https://xmlgraphics.apache.org/fop/) - it is used in our customization
+    This step processes the ``topic.fo`` XSL-FO file and converts it to the final PDF output file. 
+    There are three XSL-FO processors that you can use for this step:
+    * [Apache FOP](https://xmlgraphics.apache.org/fop/) - (This is what we used in our customization)
     * [Antenna House](https://www.antennahouse.com/antenna1/)
     * [RenderX XEP] (http://www.renderx.com/tools/xep.html)
 
