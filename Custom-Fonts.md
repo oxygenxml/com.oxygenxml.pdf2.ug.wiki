@@ -30,7 +30,7 @@ In our customization, the Apache FOP configuration file is named [fop.xconf](htt
 
 The PDF plugin uses a font mapping mechanism, which basically means that you don't reference 
 physical fonts in your XSL-FO file. Instead, in the XSL-FO file, you will use logical fonts 
-(or aliases) and they will be replaced with references to the physical fonts by looking 
+(or aliases) and they will be replaced with references to the physical fonts found 
 in the [font-mappings.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/font-mappings.xml) file that is located in the ``Customization/fo/`` folder.
 
 Here is the process:
