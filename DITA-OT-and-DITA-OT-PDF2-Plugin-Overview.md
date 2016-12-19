@@ -23,8 +23,8 @@ The DITA to PDF transformation is a multi-step transformation, as you can see in
 
 * **PDF plugin processing steps**
 
-    These steps are converting the ``_merged.xml`` file to the ``topic.fo`` XSL-FO file. 
-    They are part of the PDF plugin and all of they are described in the 
+    During the PDF plugin processing phase, the ``_merged.xml`` file is converted to a ``topic.fo`` XSL-FO file. 
+    This process is described in the 
     [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/PdfDefault.html).
      
     The most important step is ``transform.topic2fo.main`` implemented with an XSLT transformation.
