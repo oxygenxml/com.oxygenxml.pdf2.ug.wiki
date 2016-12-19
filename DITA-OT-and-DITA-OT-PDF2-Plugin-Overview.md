@@ -1,6 +1,6 @@
 ## DITA-OT
 
-**DITA-OT** is an open-source publishing engine for XML content authored in DITA. It takes a set of **DITA** files as input and transform them in various outputs like:
+**DITA-OT** is an open-source publishing engine for XML content authored in DITA. It processes a set of **DITA** files and transforms them in various outputs, including:
 * HTML5 or XHTML
 * PDF
 * Eclipse Help
