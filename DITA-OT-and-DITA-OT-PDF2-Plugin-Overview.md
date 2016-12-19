@@ -10,16 +10,16 @@
 
 ## DITA-OT PDF plugin
 
-The **DITA-OT** processor comes bundle with several plugins including the **DITA-OT PDF** plugin. Like **DITA-OT**, the DITA-OT PDF plugin is implemented in Java, Ant and XSLT.
+The **DITA-OT** processor comes bundled with several plugins, including the **DITA-OT PDF** plugin. Like **DITA-OT**, the DITA-OT PDF plugin is implemented in Java, Ant, and XSLT.
 
-The DITA to PDF transformation is a multi-step transformation as you can see in the next diagram:
+The DITA to PDF transformation is a multi-step transformation, as you can see in this diagram:
 ![](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/pdf2_plugin_overview.png)
 
 * **DITA-OT pre-processing steps**
 
-    The pre-processing steps typically runs at the beginning of every DITA-OT 
-  transformation. At the end, they produce a ``_merged.xml`` merged file 
-  that includes all referenced topics. You can read more about the pre-processing steps in the [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html).
+    The pre-processing steps typically run at the beginning of every DITA-OT 
+  transformation. At the end, they produce a ``_merged.xml`` file 
+  that contains all referenced topics. You can read more about the pre-processing steps in the [DITA-OT documentation](http://www.dita-ot.org/2.4/dev_ref/DITA-OTPreprocess.html).
 
 * **PDF plugin processing steps**
 
