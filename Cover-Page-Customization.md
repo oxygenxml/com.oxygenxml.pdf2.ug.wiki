@@ -1,11 +1,11 @@
 The cover page for the PDF output might be the first thing you want to customize since most companies want a custom design for the first page, 
 such as a unique logo and a title with custom fonts.
 
-For the oXygen XML Editor user manual, we have chosen a pretty simple design with our logo and a specific title in front of a custom background:
+For our PDF customization of the oXygen XML Editor user manual, we chose a pretty simple design with our logo and a specific title in front of a custom background:
 
 ![Cover Page](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/cover.png)
 
-To implement this, we have made the following customizations:
+To implement this, we made the following customizations:
 
 * **Logo and title** 
     
