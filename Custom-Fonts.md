@@ -5,7 +5,7 @@ In our case, we used the [Google Roboto](https://fonts.google.com/specimen/Robot
 
 ## Configuring the Apache FOP to use the Roboto font
 
-The **Apache FOP** processor allows you to specify a directory for fonts. Moreover, you can configure it to scan this fonts directory recursively. 
+The **Apache FOP** processor allows you to specify a directory for fonts. Moreover, you can configure it to scan the ``fonts`` directory recursively. 
 
 This is possible through the Apache FOP configuration file, in the *fonts* section:
 ```
