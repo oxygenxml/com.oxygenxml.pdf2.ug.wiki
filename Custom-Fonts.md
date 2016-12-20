@@ -1,7 +1,7 @@
 Changing the font is one of the most common customizations when configuring PDF output. 
 If you use a set of custom fonts in your documents, you probably re-use those same fonts in the generated PDF output.
 
-In our case, we'll use the [Google Roboto](https://fonts.google.com/specimen/Roboto) font. The resources associated with this font are located in the ``fonts`` directory.
+In our case, we used the [Google Roboto](https://fonts.google.com/specimen/Roboto) font. The resources associated with this font are located in the ``fonts`` directory.
 
 ## Configuring the Apache FOP to use the Roboto font
 
