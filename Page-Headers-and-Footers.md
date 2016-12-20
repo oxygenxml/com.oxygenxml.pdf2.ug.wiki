@@ -29,7 +29,7 @@ In our customization, we set the **force-page-count** attribute
 to **auto** so that no blank pages are produced. See the implementation in: [Customization/fo/attrs/commons-attr.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/attrs/commons-attr.xsl).
 
 ## Resetting page numbering on first chapter
-We decided to use two different styles for page numbering. In the first part of the user manual that includes the Table of Contents, we want to use Roman numerals, but for the rest of the manual, we want to reset it to use Arabic digits.
+We decided to use two different styles for page numbering. In the first part of the user manual that includes the Table of Contents, we used Roman numerals, but for the rest of the manual, we reset it to use Arabic digits.
 
 To reset the page numbers in XSL-FO, the ``initial-page-number`` attribute should be specified on the ``fo:page-sequence`` element. 
 
