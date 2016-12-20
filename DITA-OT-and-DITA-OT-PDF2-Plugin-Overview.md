@@ -41,7 +41,7 @@ The DITA to PDF transformation is a multi-step transformation, as you can see in
     * [Antenna House](https://www.antennahouse.com/antenna1/)
     * [RenderX XEP] (http://www.renderx.com/tools/xep.html)
 
-## Technologies to understand before creating your own PDF customization
+## Technologies to understand before customizing your own PDF
 There are some technologies that you may want to explore before
 starting to create your own PDF customization: 
 * **XSLT**
