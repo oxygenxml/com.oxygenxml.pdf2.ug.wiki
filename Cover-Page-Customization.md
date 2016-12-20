@@ -29,8 +29,8 @@ To implement this, we made the following customizations:
 This customization is used to generate three distributions of our user manual for the following products: **oXygen XML Editor**, **oXygen XML Author**, and **oXygen XML Developer**. 
 
 Each of the published distributions have different logos and background images. 
-Therefore, we need an XSLT parameter to identify the current published distribution.
-In this scope, we've declared the **oxy-ug-distribution** parameter in the 
+Therefore, we needed an XSLT parameter to identify the current published distribution.
+In this scope, we declared the **oxy-ug-distribution** parameter in the 
 [com.oxygenxml.pdf2.ug/Customization/fo/xsl/custom.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/custom.xsl) stylesheet. 
 To make this parameter available for the DITA ANT process, it should be also declared in com.oxygenxml.pdf2.ug/plugin.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/plugin.xml) (see the **dita.conductor.pdf2.param** extension point).
 
