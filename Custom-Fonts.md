@@ -64,7 +64,7 @@ Here is the process:
     </logical-font>
     ````
     Notice that the first referenced font is ``Roboto``, so it will be preferred for rendering characters. 
-    If there is a character that cannot be rendered with ``Roboto``, then the next referenced font will be used (Helvetica in our case) and so on.
+    If there is a character that cannot be rendered with ``Roboto``, then the next referenced font will be used (``Helvetica`` in our case) and so on.
      
 
 **Important**:
