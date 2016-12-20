@@ -1,4 +1,4 @@
-The scope of this plugin is to help people that want to create a **PDF customization plugin**. 
+The scope of this plugin is to help people that want to create a **PDF customization**. 
 Before starting development, it is recommended that you understand how the plugin is organized, 
 which technologies you need to know, and where you can find more information.
 
