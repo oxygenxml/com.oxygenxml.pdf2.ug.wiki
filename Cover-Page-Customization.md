@@ -21,7 +21,7 @@ To implement this, we made the following customizations:
     stylesheet (see the **region-body__frontmatter.odd** attribute set).
     
     This attribute set defines the **background-image** property for the **fo:region-body** associated with 
-    the front cover page. To impose a fixed dimension to the background image we have used two 
+    the front cover page. To impose a fixed dimension to the background image, we used two 
     Apache FOP extensions: **fox:background-image-width** and **fox:background-image-height**.
     
 ## Declaring PDF plugin parameters to specify a certain product
