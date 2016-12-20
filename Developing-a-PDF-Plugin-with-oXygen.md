@@ -2,7 +2,7 @@ This topic contains some tips for developing a PDF customization plugin with oXy
 
 ## Display the PDF transformation output console
 
-The PDF transformation output console is hidden by default because the majority of users are not interested in the information displayed there. However, if you want to analyze or understand how the PDF plugin works, this 
+In oXygen XML Editor, the PDF transformation output console is hidden by default because the majority of users are not interested in the information displayed there. However, if you want to analyze or understand how the PDF plugin works, this 
 console contains useful information. You can display this console by going to **Options/Preferences/DITA** and selecting **Always** for the **Show Console Output** option.
 
 ![PDF console](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/pdf-console.png)
