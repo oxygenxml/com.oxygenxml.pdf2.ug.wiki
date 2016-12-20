@@ -2,7 +2,7 @@ The scope of this plugin is to help people that want to create a **PDF customiza
 Before starting development, it is recommended that you understand how the plugin is organized, 
 which technologies you need to know, and where you can find more information.
 
-## Customizations Covered in this Plugin
+## Customizations covered in this plugin
 PDF output can be customized in many ways. This plugin only covers few of them, but if you understand how these particular customizations work, it will be easy for you to customize other parts of the PDF.    
 
 This plugin includes the following customizations for particular parts of the PDF:
