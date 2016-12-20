@@ -6,7 +6,7 @@ Notice that the chapter title and page number are generated on the page header, 
 
 You can analyze the default implementation by looking at the ``org.dita.pdf2/xsl/fo/static-content.xsl`` stylesheet.
 
-We customized the static content generation to do the following:
+For our customization, we modified the static content generation to do the following:
 * Display the chapter title and page number in the page footer.
 * Render the chapter title on the left side and page number on the right side.  
 * Omit the chapter title from the first page since it is already displayed in the center of the page.
