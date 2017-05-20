@@ -24,14 +24,14 @@ This is possible through the Apache FOP configuration file, in the *fonts* secti
 See more details in the [Bulk Font Configuration](https://xmlgraphics.apache.org/fop/2.1/fonts.html#bulk) 
 section from the Apache FOP documentation.
 
-In our customization, the Apache FOP configuration file is named [fop.xconf](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/fop.xconf) and it is located in the project root directory.
+In our customization, the Apache FOP configuration file is named [fop.xconf](https://github.com/oxygenxml/com.oxygenxml.pdf2.ug/blob/master/fop.xconf) and it is located in the project root directory.
 
 ## Customizing the PDF plugin to use the Roboto font
 
 The PDF plugin uses a font mapping mechanism, which basically means that you don't reference 
 physical fonts in your XSL-FO file. Instead, in the XSL-FO file, you will use logical fonts 
 (or aliases) and they will be replaced with references to the physical fonts found 
-in the [font-mappings.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/font-mappings.xml) file that is located in the ``Customization/fo/`` folder.
+in the [font-mappings.xml](https://github.com/oxygenxml/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/font-mappings.xml) file that is located in the ``Customization/fo/`` folder.
 
 Here is the process:
 
