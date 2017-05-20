@@ -29,4 +29,4 @@ For our customization, this template was changed to generate only the chapter's 
     For our customization, we changed this template to generate both areas, one after another, in a single column.
     [[https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/pdf2-customization-wiki-topics/images/minitoc_transform.PNG]]
 
-You can see all of these changes in the GITHUB project associated with this customization: [com.oxygenxml.pdf2.ug/Customization/fo/xsl/commons.xsl](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/commons.xsl).
+You can see all of these changes in the GITHUB project associated with this customization: [com.oxygenxml.pdf2.ug/Customization/fo/xsl/commons.xsl](https://github.com/oxygenxml/com.oxygenxml.pdf2.ug/blob/master/Customization/fo/xsl/commons.xsl).
