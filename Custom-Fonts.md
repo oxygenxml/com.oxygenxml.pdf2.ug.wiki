@@ -35,7 +35,7 @@ in the [font-mappings.xml](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/b
 
 Here is the process:
 
-1. The XSLT stylesheets used to generate the XSL-FO output contain code like this:
+1. The XSLT stylesheets used to generate the XSL-FO output contains code like this:
 
     ```
     <xsl:attribute name="font-family">sans-serif</xsl:attribute>
