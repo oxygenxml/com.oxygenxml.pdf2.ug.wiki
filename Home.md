@@ -28,8 +28,8 @@ This plugin includes the following customizations for particular parts of the PD
      This customization shows you how to change the color for the chapter title in the **Table of Contents** and the grouping letter in the **Index**.
 
 This project uses [Travis CI](https://travis-ci.org/) for continuous integration, so a PDF sample is generated whenever the customization is modified. You can view the results of this customization by opening one of the following recently generated PDFs:
-* [oXygen XML Editor User Manual](https://oxygenxml.github.io/com.oxygenxml.pdf2.ug/blob/gh-pages/oXygen-ug/editor/UserManual.pdf)
-* [oXygen XML Author User Manual](https://oxygenxml.github.io/com.oxygenxml.pdf2.ug/blob/gh-pages/oXygen-ug/author/UserManual.pdf)
-* [oXygen XML Developer User Manual](https://oxygenxml.github.io/com.oxygenxml.pdf2.ug/blob/gh-pages/oXygen-ug/developer/UserManual.pdf)
+* [oXygen XML Editor User Manual](https://oxygenxml.github.io/com.oxygenxml.pdf2.ug/oXygen-ug/editor/UserManual.pdf)
+* [oXygen XML Author User Manual](https://oxygenxml.github.io/com.oxygenxml.pdf2.ug/oXygen-ug/author/UserManual.pdf)
+* [oXygen XML Developer User Manual](https://oxygenxml.github.io/com.oxygenxml.pdf2.ug/oXygen-ug/developer/UserManual.pdf)
 
 **Note** This customization was tested with [DITA-OT 2.4](http://www.dita-ot.org/2.4/).
