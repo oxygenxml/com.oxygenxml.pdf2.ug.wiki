@@ -19,7 +19,7 @@ This plugin includes the following customizations for particular parts of the PD
      
      By default, the DITA-OT PDF plugin generates chapter titles and page numbers in the header area. This customization shows you how to move them to the footer area as well as some other small customizations.
 
-4. [First page in a chapter](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Customizing-the-chapter's-first-page)
+4. [First page in a chapter](https://github.com/radu-pisoi/com.oxygenxml.pdf2.ug/wiki/Customizing-the-First-Page-of-a-Chapter)
      
      This customization shows you how to change the layout of the first page in each chapter.
 
